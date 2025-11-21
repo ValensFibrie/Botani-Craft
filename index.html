@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Tanaman Herbal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="splash-screen">
+        <div class="logo-placeholder">🌱 BotaniCraft 🌿</div>
+        <p>Aplikasi Informasi Tanaman Herbal</p>
+    </div>
+
+    <div class="app-container hidden">
+        <header class="app-header">
+            <h1>🌱 BotaniCraft 🌿</h1>
+            <p class="feature-info">Informasi Komprehensif 15 tanaman herbal pilihan.</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" data-tab="search">🔍 Cari Manual</button>
+            <button class="tab-button" data-tab="list">A-Z</button>
+        </div>
+
+        <div id="search-tab-content">
+            <div class="search-box-container">
+                <input type="text" id="searchInput" placeholder="Cari nama tanaman (misal: Kunyit)">
+                <button class="main-button" id="searchButton">Cari</button>
+            </div>
+
+            <div id="searchResult" class="result-container hidden">
+                <div id="resultImage" class="image-placeholder">
+                    </div>
+                
+                <h3><span id="resultNama"></span> <small>(<span id="resultLatin"></span>)</small></h3>
+                <div class="tag-container" id="resultKategori"></div>
+                
+                <hr>
+
+                <p><strong>Manfaat Utama:</strong> <span id="resultManfaat"></span></p>
+                <p><strong>Dosis Aman Harian:</strong> <span id="resultDosis"></span></p>
+                <p><strong>Senyawa Aktif & Cara Kerja:</strong> <span id="resultSenyawaAktif"></span></p>
+                
+                <hr>
+                
+                <p><strong>Cara Penggunaan & Resep Dasar:</strong> <span id="resultPenggunaan"></span></p>
+                <p><strong>Peringatan & Efek Berlebihan:</strong> <span id="resultKekurangan"></span></p>
+                <p><strong>Deskripsi Kategori:</strong> <span id="resultDeskripsiKategori"></span></p>
+            </div>
+            
+            <p id="searchMessage" class="hidden" style="text-align: center; margin-top: 20px;">Tanaman tidak ditemukan dalam daftar 15 pilihan.</p>
+        </div>
+        
+        <div id="list-tab-content" class="hidden">
+            <ul id="herbalList" class="herbal-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
